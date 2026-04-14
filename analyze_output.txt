@@ -1,0 +1,15 @@
+﻿Analyzing lib...
+
+   info - screens\ai_assistant_screen.dart:94:39 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - screens\settings_screen.dart:145:13 - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - screens\tax_estimation_screen.dart:110:50 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - screens\tax_estimation_screen.dart:110:54 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - screens\tax_estimation_screen.dart:110:59 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - utils\app_routes.dart:106:24 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - utils\app_routes.dart:106:28 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - utils\app_routes.dart:107:42 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - utils\app_routes.dart:115:24 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - utils\app_routes.dart:115:28 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - utils\app_routes.dart:116:42 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+
+11 issues found.

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "779200924017",
+    "project_id": "finmate-eac45",
+    "storage_bucket": "finmate-eac45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:779200924017:android:378ae78ee3f3aee4408ed0",
+        "android_client_info": {
+          "package_name": "com.example.my_first_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZnvvYn4mzWz003DTCWTscuz9yXxmZyEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

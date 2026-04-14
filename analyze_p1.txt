@@ -1,0 +1,10 @@
+﻿Analyzing lib...
+
+   info - utils\app_routes.dart:91:24 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - utils\app_routes.dart:91:28 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - utils\app_routes.dart:92:42 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - utils\app_routes.dart:100:24 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - utils\app_routes.dart:100:28 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - utils\app_routes.dart:101:42 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+
+6 issues found.
